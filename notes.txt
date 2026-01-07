@@ -1,0 +1,13 @@
+GVCS Skill-1 Notes
+
+This repository is created to demonstrate:
+1. Creating a GitHub repository
+2. Uploading files using GitHub website
+3. Basic version control concepts
+4. Java program management using Git
+
+Files included:
+- main.java : Java program example
+- notes.txt : Project description
+
+Student Name: (Your Name)
